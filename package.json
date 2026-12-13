@@ -1,0 +1,19 @@
+{
+  "name": "@local/dsh-wenhao",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "engines": {"dsh": "0.3.0-rc.1"},
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/mode.test.mjs"
+  }
+}

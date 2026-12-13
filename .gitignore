@@ -1,0 +1,18 @@
+# Publish only reviewed bundle files. Extend this list deliberately.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/package.json
+!/build.mjs
+!/cordis.patch.yml
+!/src/
+/src/*
+!/src/index.ts
+!/dist/
+/dist/*
+!/dist/index.js
+!/test/
+/test/*
+!/test/host.mjs
+!/test/mode.test.mjs
